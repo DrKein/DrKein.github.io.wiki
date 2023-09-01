@@ -1,2 +1,1 @@
-- Place
-  - feed : https://place.line.me/feed
+Welcome
